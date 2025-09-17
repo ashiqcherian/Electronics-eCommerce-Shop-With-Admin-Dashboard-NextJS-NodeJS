@@ -16,7 +16,7 @@ const CartPage = () => {
             Shopping Cart
           </h1>
           <Suspense fallback={<Loader />}>
-            <CartModule />
+            <CartModul />
           </Suspense>
         </div>
       </div>
