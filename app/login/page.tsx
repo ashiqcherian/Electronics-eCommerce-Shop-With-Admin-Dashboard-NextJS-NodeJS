@@ -31,7 +31,7 @@ const LoginPage = () => {
       return;
     }
 
-    if (!password || password.length < 8) {
+    if (!password) {
       setError("Password is invalid");
       toast.error("Password is invalid");
       return;
