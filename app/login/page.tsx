@@ -31,12 +31,6 @@ const LoginPage = () => {
       return;
     }
 
-    if (!password) {
-      setError("Password is invalid");
-      toast.error("Password is invalid");
-      return;
-    }
-
     const res = await signIn("credentials", {
       redirect: false,
       email,
