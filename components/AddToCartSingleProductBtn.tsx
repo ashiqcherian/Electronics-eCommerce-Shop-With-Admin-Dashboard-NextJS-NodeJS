@@ -29,7 +29,6 @@ const AddToCartSingleProductBtn = ({ product, quantityCount } : SingleProductBtn
       amount: quantityCount
     });
     calculateTotals();
-    toast.success("Product added to the cart");
   };
   return (
     <button
